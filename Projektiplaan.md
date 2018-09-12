@@ -26,6 +26,7 @@ Etapp 1 9p
 1.	Rakenduse koodirepositooriumi ülesseadmine 1p
 2.	Prototüüp 3p
 3.	Projektiplaan 5p
+
 Etapp 2 39.8p
 1.	Rakenduse ülesseadmine testkeskkonda 5p
 2.	(X)HTML kehtivus 2p
@@ -46,6 +47,7 @@ Etapp 2 39.8p
 17.	 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) 4.2p
 18.	 AJAX kasutamine 4.2p
 19.	 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 4.2p
+
 Etapp 3 31.4
 1.	(X)HTML kehtivus 2p
 2.	CSS kehtivus 2p
@@ -59,6 +61,7 @@ Etapp 3 31.4
 10.	 Veebilehel sisu esitamine kaardil 3.6
 11.	 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 3.6p
 12.	 Külaliste statistika kogumine 7.2p
+
 Etapp 4 14p
 1.	(X)HTML kehtivus 2p
 2.	CSS kehtivus 2p
@@ -67,6 +70,7 @@ Etapp 4 14p
 5.	Kujundus, sisu ja loogika on eraldatud 2p
 6.	Heade praktikate järgimine 3p
 7.	Mitmekeelne kasutajaliides 3p
+
 Etapp 5 17p
 1.	(X)HTML kehtivus 2p
 2.	CSS kehtivus 2p
@@ -75,6 +79,7 @@ Etapp 5 17p
 5.	Kujundus, sisu ja loogika on eraldatud 2p
 6.	Heade praktikate järgimine 3p
 7.	Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) 6p
+
 Etapp 6 23p
 1.	(X)HTML kehtivus 2p
 2.	CSS kehtivus 2p
@@ -84,6 +89,7 @@ Etapp 6 23p
 6.	Heade praktikate järgimine 3p
 7.	Automaattestid (tähtajaline, 6. etapp) 6p
 8.	Jõudlustestid (tähtajaline, 6. etapp) 6p
+
 Etapp 7 11p
 1.	(X)HTML kehtivus 2p
 2.	CSS kehtivus 2p
