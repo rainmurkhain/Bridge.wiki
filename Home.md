@@ -1,11 +1,14 @@
 # Sisukord
-*[-- [[Projektiplaan]] --]
 
-*[-- [[Etapid, versioonid]] --]
 
-*[-- [[Prototüüp]] --]
 
-*[-- [[Kasutatud võtted etappidel]] --]
+[[Projektiplaan]]
 
-*[-- [[Jõudlustestid]] --]
+[[Etapid, versioonid]]
+
+[[Prototüüp]]
+
+[[Kasutatud võtted etappidel]]
+
+[[Jõudlustestid]]
 
