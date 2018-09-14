@@ -15,7 +15,7 @@ Otsustasime kasutada backendis NodeJS, sest me tahame seda õppida ja oleme uuen
 
 Frontendis otsustasime kasutada HTML, CSS ja Javascripti. Basic package. Kui tekib vajadus, siis lisame midagi muud.
 
-Andmebaasiks valisime MongoDB, sest suu tundub tore :)
+Andmebaasiks valisime MongoDB, sest see tundub tore :)
 
 # Punktid etappide järgi
 Kokku 145.2 + 5p funktsionaalsusest = 150.2p
