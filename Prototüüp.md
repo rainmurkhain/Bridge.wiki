@@ -1,7 +1,6 @@
 Selline ta umbes välja hakkab nägema:
 # Avaleht
-![](https://ibb.co/dDNQez)
-//https://ibb.co/dDNQez
+https://ibb.co/dDNQez
 # Sisselogitud vaade
 https://ibb.co/hCMqCK
 # Turniiritabel
