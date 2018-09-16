@@ -1,6 +1,6 @@
 Selline ta umbes välja hakkab nägema:
 # Avaleht
-![](https://ibb.co/dDNQez)
+![](https://image.ibb.co/cwDnsK/avaleht.png)
 https://ibb.co/dDNQez
 # Sisselogitud vaade
 https://ibb.co/hCMqCK
