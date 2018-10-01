@@ -1,0 +1,20 @@
+## 2. etapp
+
+Selle etapi suurim ülesanne oli kindlasti rakenduse ülesseadmine testkeskkonda. Esimest korda on meie app ligipääsetav kõigile vaba interneti külastajatele lehelt https://bridge-ee.herokuapp.com
+
+## 2. etapi funktsionaalsus
+
+Rakenduse ülesseadmine testkeskkonda
+(X)HTML kehtivus
+CSS kehtivus
+Veebilehitsejate tugi
+Aknasuuruste tugi
+Kujundus, sisu ja loogika on eraldatud
+Heade praktikate järgimine
+Andmete salvestamine andmebaasi
+Andmebaasi andmete esitamine
+Agregeeritud andmete esitamine
+Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+Leheosade hilisem laadimine
+Automaatteavitus
+Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
