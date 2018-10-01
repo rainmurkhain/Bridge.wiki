@@ -18,3 +18,6 @@ Selle etapi suurim ülesanne oli kindlasti rakenduse ülesseadmine testkeskkonda
 * Leheosade hilisem laadimine
 * Automaatteavitus
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
+
+Tag on olemas!
+01.10.2018 18:15
