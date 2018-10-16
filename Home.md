@@ -8,7 +8,5 @@
 
 [[Prototüüp]]
 
-[[Kasutatud võtted etappidel]]
-
 [[Jõudlustestid]]
 
