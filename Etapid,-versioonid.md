@@ -1,3 +1,13 @@
+## 4. etapp
+
+Selle etapi jooksul ...
+
+## 4. etapi funktsionaalsus
+
+* ...
+* ...
+
+
 ## 3. etapp
 
 Selle etapi jooksul panime ennast Google kaardile ja kogume kasutajate andmeid.
