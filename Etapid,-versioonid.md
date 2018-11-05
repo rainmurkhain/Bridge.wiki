@@ -5,6 +5,7 @@ Selle etapi jooksul ...
 ## 4. etapi funktsionaalsus
 
 * SSL kasutamine (https)
+* interaktiivne ehk rakendusesisene abiinfo (emaili vormi tooltip)
 * ...
 
 
