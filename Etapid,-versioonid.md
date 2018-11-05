@@ -9,6 +9,8 @@ Selle etapi jooksul jõudsime ära teha kaks korda rohkem võtteid kui eelmisel 
 * Otsingumootoritele optimeerimine
 * Kasutajakontoga autentimine
 
+Tag olemas!
+
 
 ## 3. etapp
 
