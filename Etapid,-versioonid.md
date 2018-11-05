@@ -7,7 +7,7 @@ Selle etapi jooksul ...
 * SSL kasutamine (https)
 * Interaktiivne ehk rakendusesisene abiinfo (emaili vormi tooltip)
 * Otsingumootoritele optimeerimine
-* ...
+* Kasutajakontoga autentimine
 
 
 ## 3. etapp
