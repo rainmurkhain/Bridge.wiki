@@ -1,6 +1,6 @@
 ## 4. etapp
 
-Selle etapi jooksul ...
+Selle etapi jooksul jõudsime ära teha kaks korda rohkem võtteid kui eelmisel korral!
 
 ## 4. etapi funktsionaalsus
 
