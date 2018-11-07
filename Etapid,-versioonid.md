@@ -8,6 +8,7 @@ Selle etapi jooksul jõudsime ära teha kaks korda rohkem võtteid kui eelmisel 
 * Interaktiivne ehk rakendusesisene abiinfo (emaili vormi tooltip)
 * Otsingumootoritele optimeerimine
 * Kasutajakontoga autentimine
+* (faili laadimisvorm - oli tehtud 3. etapiks)
 
 Tag olemas!
 
