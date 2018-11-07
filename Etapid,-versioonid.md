@@ -2,7 +2,7 @@
 
 Selle etapi jooksul jõudsime ära teha kaks korda rohkem võtteid kui eelmisel korral!
 
-TÄHELEPANEKUID: oleme teinud SSL juba varem ära, päris kindel, et juba 2. etapiks.
+TÄHELEPANEKUID: oleme teinud SSL juba varem ära, päris kindel, et juba 2. etapiks, 3. etapiks sai valmis ka faililaadimisvorm ehk "Lisa uudis" ja see kuvatakse "Uudised" lehe alt. 
 
 
 
