@@ -2,6 +2,9 @@
 
 Selle etapi jooksul jõudsime ära teha kaks korda rohkem võtteid kui eelmisel korral!
 
+TÄHELEPANEKUID: oleme teinud SSL juba varem ära, päris kindel, et juba 2. etapiks.
+
+
 
 ## 4. etapi funktsionaalsus
 
