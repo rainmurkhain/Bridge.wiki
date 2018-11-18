@@ -6,9 +6,9 @@ Generic kirjeldus
 
 ## 5. etapi funktsionaalsus
 
-* ID-kaardiga sisselogimine
-* AJAX kasutamine
-* Mitmekeelsus
+* ID-kaardiga sisselogimine //kasutatav endpointil /smartid
+* AJAX kasutamine //uudiste kuvamine
+* Mitmekeelsus //esilehel nuppudest muudetav
 * ...
 
 ## 4. etapp
