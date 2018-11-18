@@ -1,3 +1,16 @@
+## 5. etapp
+
+Generic kirjeldus
+
+
+
+## 5. etapi funktsionaalsus
+
+* ID-kaardiga sisselogimine
+* AJAX kasutamine
+* Mitmekeelsus
+* ...
+
 ## 4. etapp
 
 Selle etapi jooksul jõudsime ära teha kaks korda rohkem võtteid kui eelmisel korral!
