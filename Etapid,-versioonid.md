@@ -9,6 +9,7 @@ Generic kirjeldus
 * ID-kaardiga sisselogimine //kasutatav endpointil /smartid
 * AJAX kasutamine //uudiste kuvamine
 * Mitmekeelsus //esilehel nuppudest muudetav
+* Data push // saab testida /news endpointil
 * ...
 
 ## 4. etapp
