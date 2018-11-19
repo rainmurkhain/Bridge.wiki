@@ -9,6 +9,8 @@ Sellel etapil lisasime oma lehele palju funktsionaalsust. Lisaks local loginile 
 * Mitmekeelsus // muudetav navbarilt
 * Data push // saab testida /news endpointil
 
+TAG OLEMAS
+
 ## 4. etapp
 
 Selle etapi jooksul jõudsime ära teha kaks korda rohkem võtteid kui eelmisel korral!
