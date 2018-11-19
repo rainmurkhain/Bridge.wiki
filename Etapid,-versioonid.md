@@ -1,16 +1,13 @@
 ## 5. etapp
 
-Generic kirjeldus
-
-
+Sellel etapil lisasime oma lehele palju funktsionaalsust. Lisaks local loginile saab nüüd sisse logida ka ID-kaardi ja smartIDga, lehe keelt saab muuta inglise ja eesti keele vahel. Lisaks saab vaadata andmebaasi talletatud uudiseid ning uued uudised pushitakse kõigile /news endpointil olevatele kasutajatele.
 
 ## 5. etapi funktsionaalsus
 
-* ID-kaardiga sisselogimine //kasutatav endpointil /smartid
-* AJAX kasutamine //uudiste kuvamine
-* Mitmekeelsus //esilehel nuppudest muudetav
+* ID-kaardiga sisselogimine // login lehelt
+* AJAX kasutamine // uudiste kuvamine
+* Mitmekeelsus // muudetav navbarilt
 * Data push // saab testida /news endpointil
-* ...
 
 ## 4. etapp
 
