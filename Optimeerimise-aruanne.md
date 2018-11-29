@@ -2,12 +2,19 @@
 1) Kirjas rakenduse optimeerimise eelsed näitajad (alla laetavate elementide arv, alla laetud elementide mahud, järjekord ja nende alla laadimiseks kulunud aeg). Nendele lisaks võiksid olla toodud ka mõned agregaatnäitajad (nt. PageSpeed indeks, lehe esitamiseks kulunud aeg).
 
 Alla laetavate elementide arv, mahud, järjekord, laadimisaeg- 
+
 / (bridge-ee.herokuapp.com)
+
 /stylesheets/style.css (bridge-ee.herokuapp.com) - 80.9ms, 5.66 KB
+
 …css/font-awesome.min.css (cdnjs.cloudflare.com) - 132.4ms, 6.83 KB
+
 /jquery/jquery1.js (bridge-ee.herokuapp.com) - 199.8ms, 85.22 KB
+
 /scripts/translate.js (bridge-ee.herokuapp.com) - 81.8ms, 1.42 KB
+
 /scripts/navBar.js (bridge-ee.herokuapp.com) - 87.1ms, 2.12 KB
+
 /scripts/slideshow.js (bridge-ee.herokuapp.com) - 99.4ms, 0.65 KB
 
 [Pagespeed score](https://ibb.co/G22yKMJ)
