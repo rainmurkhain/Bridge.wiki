@@ -10,7 +10,7 @@ Alla laetavate elementide arv, mahud, järjekord, laadimisaeg-
 …css/font-awesome.min.css (cdnjs.cloudflare.com) - 110 ms, 7.13 KB
 /scripts/translate.js (bridge-ee.herokuapp.com) - 150 ms, 1.54 KB
 
-![](pagespeed.png)
+[Pagespeed score](https://ibb.co/G22yKMJ)
 
 
 2) Kirjas lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasutamist kaaluti optimeerimise käigus.
