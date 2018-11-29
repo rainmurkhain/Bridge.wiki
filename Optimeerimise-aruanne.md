@@ -25,19 +25,19 @@ Lehe esitamiseks näitas PageSpeed Insights 0.6 sekundit, ent reaalselt kulus 4.
 
 2) Lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasutamist kaaluti optimeerimise käigus.
 
----1. Soovitati piltide formaati muuta JPEG 2000, JPEG XR või WebP.
+-1. Soovitati piltide formaati muuta JPEG 2000, JPEG XR või WebP.
 
----2. Lazy-loading piltide laadimine.
+-2. Lazy-loading piltide laadimine.
 
----3. Document.write() eemaldamine.
+-3. Document.write() eemaldamine.
 
 3) Kas eeltoodud lahendused võeti kasutusele või mitte. Igal lahendusel, mida kasutusele ei võetud, on juures põhjendus, miks seda ei kasutatud. Igal lahendusel, mis võeti kasutusele, on juures põhjendus, miks see kasutusele võeti (st. kui palju see mõjutas esimeses punktis toodud näitajaid).
 
----1. Piltide formaadi muutmine võeti kasutusele, jpg failid asendati WebP failidega. See kiirendas protsessi kokku 1.8 sekundit!!!
+-1. Piltide formaadi muutmine võeti kasutusele, jpg failid asendati WebP failidega. See kiirendas protsessi kokku 1.8 sekundit!!!
 
----2. Lazy-loading ei võetud kasutusele, sest see ei oleks laadimist eriti kiirendanud.
+-2. Lazy-loading ei võetud kasutusele, sest see ei oleks laadimist eriti kiirendanud.
 
----3. Document.write() eemaldamine jäeti ka tegemata, sest see mõjutab ainult neid, kellel internetiühendus on väga aeglane. Kuna seda kasutatakse mitmel lehel aitab see vältida tühist copy-paste'i. 
+-3. Document.write() eemaldamine jäeti ka tegemata, sest see mõjutab ainult neid, kellel internetiühendus on väga aeglane. Kuna seda kasutatakse mitmel lehel aitab see vältida tühist copy-paste'i. 
 
 4) Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võrreldes algseisuga.
 
