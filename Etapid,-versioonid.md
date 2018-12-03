@@ -2,7 +2,7 @@
 
 Sellel etapil tegime ära päringute arvu ja mahu piiramise, automaattestid ja jõudlustesti.
 
-## 5. etapi funktsionaalsus
+## 6. etapi funktsionaalsus
 
 * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
 * Automaattestid
