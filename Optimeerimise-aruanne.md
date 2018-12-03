@@ -35,7 +35,7 @@ Lehe esitamiseks näitas PageSpeed Insights 0.6 sekundit, ent reaalselt kulus 4.
 
 -1. Piltide formaadi muutmine võeti kasutusele, jpg failid asendati WebP failidega. See kiirendas protsessi kokku 1.8 sekundit!!!
 
--2. Lazy-loading ei võetud kasutusele, sest see ei oleks laadimist eriti kiirendanud.
+-2. Lazy-loading ei võetud kasutusele, sest see ei oleks laadimist eriti kiirendanud (vahe oli 0.1 sek).
 
 -3. Document.write() eemaldamine jäeti ka tegemata, sest see mõjutab ainult neid, kellel internetiühendus on väga aeglane. Kuna seda kasutatakse mitmel lehel aitab see vältida tühist copy-paste'i. 
 
