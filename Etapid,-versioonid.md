@@ -1,3 +1,14 @@
+## 6. etapp
+
+Sellel etapil tegime ära päringute arvu ja mahu piiramise, automaattestid ja jõudlustesti.
+
+## 5. etapi funktsionaalsus
+
+* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+* Automaattestid
+* Jõudlustestid
+
+
 ## 5. etapp
 
 Sellel etapil lisasime oma lehele palju funktsionaalsust. Lisaks local loginile saab nüüd sisse logida ka ID-kaardi ja smartIDga, lehe keelt saab muuta inglise ja eesti keele vahel. Lisaks saab vaadata andmebaasi talletatud uudiseid ning uued uudised pushitakse kõigile /news endpointil olevatele kasutajatele.
